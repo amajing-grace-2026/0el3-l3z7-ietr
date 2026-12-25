@@ -266,9 +266,9 @@
   }
 
   // ---------- banner ----------
-  var SLIDES = [['b', '5bip-xdq3-ghj1/', 'Amajing Portal'], ['a', 'Gamebalap/', 'Neon Rush'], ['c', 'ti35-1ipi-t3en/', 'Toko Komputer'], ['d', 'wm9d-83sq-y1cx/', 'Amajing Defender'], ['e', '5gcx-64k1-i1w1/', 'Ojek Hujan'], ['f', 'dunia-awal/', 'Dunia Awal'], ['g', 'ul8v-ddod-vdh3/', 'Warung Kopi Naik Kelas'], ['k', '5bip-xdq3-ghj1/', 'Semua game di Amajing Portal']];
+  var SLIDES = [['b', '5bip-xdq3-ghj1/', 'Amajing Portal'], ['a', 'Gamebalap/', 'Neon Rush'], ['c', 'ti35-1ipi-t3en/', 'Toko Komputer'], ['d', 'wm9d-83sq-y1cx/', 'Amajing Defender'], ['e', '5gcx-64k1-i1w1/', 'Ojek Hujan'], ['f', 'dunia-awal/', 'Dunia Awal', 'f-hp'], ['g', 'ul8v-ddod-vdh3/', 'Warung Kopi Naik Kelas'], ['k', '5bip-xdq3-ghj1/', 'Semua game di Amajing Portal']];
   function carousel(e) {
-    e.innerHTML = '<div class="track">' + SLIDES.map(function (s) { return '<a href="' + GH + s[1] + '" target="_blank" rel="noopener"><img src="ads/' + s[0] + '.jpg" alt="' + s[2] + '" loading="lazy"></a>'; }).join('') + '</div>';
+    e.innerHTML = '<div class="track">' + SLIDES.map(function (s) { return '<a href="' + GH + s[1] + '" target="_blank" rel="noopener"><picture>' + (s[3] ? '<source media="(max-width:640px)" srcset="ads/' + s[3] + '.jpg">' : '') + '<img src="ads/' + s[0] + '.jpg" alt="' + s[2] + '" loading="lazy"></picture></a>'; }).join('') + '</div>';
     var t = e.firstChild, sentuh = 0;
     ['pointerdown', 'focusin', 'mouseenter'].forEach(function (n) { t.addEventListener(n, function () { sentuh = Date.now(); }, { passive: true }); });
     if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;

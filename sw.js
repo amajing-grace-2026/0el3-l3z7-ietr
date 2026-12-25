@@ -1,6 +1,6 @@
 // Service worker Tes Critical Thinking — jaringan dulu, cache cadangan saat offline.
 // Naikkan CACHE setiap rilis.
-const CACHE = 'tes-critical-thinking-v2';
+const CACHE = 'tes-critical-thinking-v3';
 const CORE = ['./', './index.html', './soal.js', './app.js', './manifest.webmanifest', './icon-192.png', './favicon-32.png', './brand/logo-kecil-gelap.svg', './brand/logo-kecil.svg'];
 
 self.addEventListener('install', e => {
